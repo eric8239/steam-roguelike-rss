@@ -65,17 +65,6 @@
     "peak_seen_players": 3128,
     "first_matched": "2026-11-24T00:43:07.189750+00:00"
   },
-  "4739500": {
-    "appid": "4739500",
-    "title": "JOHN GLEEP",
-    "release_date": "2026-11-11T00:00:00+00:00",
-    "release_date_display": "Nov 11, 2026",
-    "price": "$9.59",
-    "short_description": "JOHN GLEEP is a tiny alien with a big problem. His casino is a failure and he owes the mob a galaxy. Solution? Fly from planet to planet and forcibly abduct gamblers to boost business, pay off your debt, and fix your failed marriage in this unexplainable intergalactic action-roguelike mashup.",
-    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4739500/277e381de9e54a69696e3aa6c2d80035302777fc/header.jpg?t=1795121563",
-    "peak_seen_players": 323,
-    "first_matched": "2026-11-24T00:43:07.189750+00:00"
-  },
   "3509380": {
     "appid": "3509380",
     "title": "GrimKeep",
@@ -108,5 +97,27 @@
     "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4150720/7d4ab50bd6073a912094cb2b17d0617415e002d3/header.jpg?t=1796743748",
     "peak_seen_players": 64805,
     "first_matched": "2026-12-08T17:29:22.693765+00:00"
+  },
+  "3164960": {
+    "appid": "3164960",
+    "title": "Hold The Mine",
+    "release_date": "2026-12-10T00:00:00+00:00",
+    "release_date_display": "Dec 11, 2026",
+    "price": "$9.74",
+    "short_description": "Explore and defend your mine against waves of monsters in this innovative roguelike survival game! Collect and manage your resources, discover buildings with unique effects and unleash mighty heroes to hold monsters out of the mine until the sun rises.",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3164960/20f280140be264f93fc6d0caedb9638756e6243c/header_alt_assets_0.jpg?t=1796928468",
+    "peak_seen_players": 226,
+    "first_matched": "2026-12-11T05:02:22.187572+00:00"
+  },
+  "4824220": {
+    "appid": "4824220",
+    "title": "Meltdown Crew",
+    "release_date": "2026-12-10T00:00:00+00:00",
+    "release_date_display": "Dec 10, 2026",
+    "price": "$6.79",
+    "short_description": "Run a barely-stable nuclear reactor with your friends in this online co-op physics chaos game. Fix broken systems, manage radiation, survive power outages, and prevent a total meltdown before everything goes horribly wrong.",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4824220/be20def0e7a94da0b6b512ed76841153554de996/header.jpg?t=1796918418",
+    "peak_seen_players": 1526,
+    "first_matched": "2026-12-11T05:02:22.187572+00:00"
   }
 }
