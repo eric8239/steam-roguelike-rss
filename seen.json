@@ -43,28 +43,6 @@
     "peak_seen_players": 385,
     "first_matched": "2026-11-24T00:43:07.189750+00:00"
   },
-  "4459590": {
-    "appid": "4459590",
-    "title": "Slotbound",
-    "release_date": "2026-11-12T00:00:00+00:00",
-    "release_date_display": "Nov 12, 2026",
-    "price": "$8.99",
-    "short_description": "A roguelike auto-battler defense where luck meets strategy. Spin a 3x3 slot machine to summon units and grow your army by absorbing others. Use Items and Cores to manipulate the odds and survive challenging judgement waves and boss waves. Every spin and every choice counts.",
-    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4459590/560f439f789caa08634fbf9ff462c73bf06fbf41/header.jpg?t=1795095339",
-    "peak_seen_players": 22151,
-    "first_matched": "2026-11-24T00:43:07.189750+00:00"
-  },
-  "2784470": {
-    "appid": "2784470",
-    "title": "9 Kings",
-    "release_date": "2026-11-12T00:00:00+00:00",
-    "release_date_display": "Nov 12, 2026",
-    "price": "$9.99",
-    "short_description": "A fast-paced roguelike kingdom builder. Grow your empire and fight massive battles against powerful rival kings. Break the game with thousands of insane builds to become the King of Kings.",
-    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2784470/640a138fbc6918daa276a4653360eca9e4488b65/header.jpg?t=1795189473",
-    "peak_seen_players": 3128,
-    "first_matched": "2026-11-24T00:43:07.189750+00:00"
-  },
   "3509380": {
     "appid": "3509380",
     "title": "GrimKeep",
@@ -95,7 +73,7 @@
     "price": "$4.99",
     "short_description": "Face off in a Russian roulette drinking survival with a demon who'd kill for you\u2014or kill you\u2014where it's puke or be puked on for your soul. The more you drink, the more the rules break down, until it all spills into one hell of a night you'll never forget.",
     "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4150720/7d4ab50bd6073a912094cb2b17d0617415e002d3/header.jpg?t=1796743748",
-    "peak_seen_players": 64805,
+    "peak_seen_players": 91033,
     "first_matched": "2026-12-08T17:29:22.693765+00:00"
   },
   "3164960": {
@@ -106,7 +84,7 @@
     "price": "$9.74",
     "short_description": "Explore and defend your mine against waves of monsters in this innovative roguelike survival game! Collect and manage your resources, discover buildings with unique effects and unleash mighty heroes to hold monsters out of the mine until the sun rises.",
     "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3164960/20f280140be264f93fc6d0caedb9638756e6243c/header_alt_assets_0.jpg?t=1796928468",
-    "peak_seen_players": 286,
+    "peak_seen_players": 327,
     "first_matched": "2026-12-11T05:02:22.187572+00:00"
   },
   "4824220": {
@@ -119,5 +97,16 @@
     "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4824220/be20def0e7a94da0b6b512ed76841153554de996/header.jpg?t=1796918418",
     "peak_seen_players": 2846,
     "first_matched": "2026-12-11T05:02:22.187572+00:00"
+  },
+  "3123420": {
+    "appid": "3123420",
+    "title": "Navigator Project",
+    "release_date": "2026-12-08T00:00:00+00:00",
+    "release_date_display": "Dec 8, 2026",
+    "price": "$11.19",
+    "short_description": "A twin-stick bullet hell roguelite with anime-style Navigators to meet and evolve. Dodge barrages, combine weapons and upgrades, chart branching routes, and take on massive bosses. Unlock new Navigator forms and discover their stories.",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3123420/f0677d3c8f3243a028235824165e6c7de57a4f9c/header.jpg?t=1797065159",
+    "peak_seen_players": 216,
+    "first_matched": "2026-12-12T13:06:43.711610+00:00"
   }
 }
